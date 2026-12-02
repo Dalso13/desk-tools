@@ -1,74 +1,93 @@
 # Desk Tools
 
-책상 위에 늘 켜 두고 쓰는 작은 도구 모음입니다. 맥과 Windows 에서 같은 모습으로 동작합니다. 아직 만들어 가는 중입니다 🚧.
+English · [한국어](README.ko.md)
 
-Desk Tools 는 화면 캡처, 클립보드 기록, 화면에 붙이는 메모, 개발할 때 자주 여는 변환기들을 **앱 하나**에 모은 데스크탑 앱입니다.
-평소에는 메뉴 막대(Windows 는 알림 영역)에 조용히 떠 있다가, 필요할 때 단축키로 불러 씁니다.
-여러 유틸리티 앱을 따로 켜 두지 않아도 되도록, 그리고 그 대신 무거워지지 않도록 만드는 것이 목표입니다.
+[![Latest release](https://img.shields.io/github/v/release/Dalso13/desk-tools?label=release)](https://github.com/Dalso13/desk-tools/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Dalso13/desk-tools/total)](https://github.com/Dalso13/desk-tools/releases)
+![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2B-lightgrey)
 
-이 저장소에는 **설치 파일과 릴리스 노트만** 올라옵니다. 소스 코드는 공개하지 않습니다.
+**A small toolbox that lives in your menu bar.**
+Screenshots, clipboard history, sticky notes and the little converters you open every day — in one lightweight app for macOS and Windows.
+
+<!-- Hero screenshot: put an image in docs/ and uncomment
+![Desk Tools](docs/screenshot.png)
+-->
+
+> [!NOTE]
+> This repository only hosts installers and release notes. The source code is not public.
+
+## Contents
+
+- [Why Desk Tools](#why-desk-tools)
+- [Features](#features)
+- [Download](#download)
+- [FAQ](#faq)
+- [License](#license)
+
+## Why Desk Tools
+
+- **One app instead of five** — capture, clipboard, notes, color picker and converters, one shortcut away.
+- **Light when idle** — sits in the menu bar at ~0% CPU. Windows only open when you need them.
+- **Stays on your computer** — no account, nothing is sent anywhere. Works offline.
+- **Same on Mac and Windows** — same tools, same shortcuts.
 
 ## Features
 
-Desk Tools 는 성격이 비슷한 도구를 묶어 사이드바에 보여 줍니다. 쓰지 않는 도구는 설정에서 꺼 둘 수 있고, 꺼 둔 도구는 메뉴와 단축키에서도 사라집니다.
+**Capture**
+- **Screenshot** — area, window or full screen, then draw on it
+- **Screen recording** — record video and turn it into a GIF
+- **Board** — lay out several captures on one canvas and export
+- **Ruler** — measure sizes and gaps on screen
 
-**캡처** — 영역 · 창 · 화면 전체를 찍고 그 위에 바로 그릴 수 있습니다(화면 캡처). 같은 방식으로 동영상을 녹화하고 GIF 로 이어 만들 수 있습니다(화면 녹화).
-여러 장의 캡처는 한 장에 모아 배치해 내보내고(보드), 화면 위 요소의 크기와 간격은 자로 재서 값을 복사합니다(화면 자).
+**Clipboard**
+- **Clipboard history** — text, colors and images, pasted back with a shortcut
+- **Snippets** — saved text you can paste anywhere
+- **Symbols** — arrows, punctuation and math symbols
 
-**클립보드** — 복사한 글 · 색 · 이미지를 기록해 두었다가 단축키로 띄운 작은 창에서 다시 붙여 넣습니다.
-자주 쓰는 문장은 이름을 붙여 두고(스니펫), 화살표 · 문장부호 · 수학 기호는 같은 창의 탭에서 찾아 넣습니다(기호).
+**Notes**
+- **Sticky notes** — Markdown notes pinned to your screen. Type `/` for headings, checklists and more. Each note is a plain `.md` file.
 
-**메모** — 화면에 붙여 두는 마크다운 포스트잇입니다. 쓰는 그 자리에서 제목 · 목록 · 체크박스가 꾸며지고, `/` 를 치면 양식을 골라 넣을 수 있습니다.
-메모 한 장은 `.md` 파일 하나로 저장되어, 다른 편집기에서도 그대로 열립니다.
+**Color, image & video**
+- **Color picker** — pick from the screen, copy in several formats
+- **Image converter** — batch convert, compress and resize to WebP, AVIF, JPEG or PNG
+- **Video to GIF** — pick a range, size and frame rate
 
-**색 · 이미지 · 영상** — 화면이나 이미지에서 색을 집어 여러 표기로 복사하고(스포이드), 이미지를 WebP · AVIF · JPEG · PNG 로 한꺼번에 변환 · 압축 · 리사이즈하며, 동영상의 구간을 골라 GIF 로 만듭니다.
+**Text**
+- JSON formatter · JWT decoder · Base64 · Timestamp converter · UUID
 
-**글** — JSON 정리, JWT 풀기, Base64, 시간(타임스탬프) 변환, UUID 만들기처럼 개발하다 자주 여는 작은 변환기들입니다. 모두 인터넷에 보내지 않고 내 컴퓨터 안에서만 처리합니다.
-
-## Screenshots
-
-<!-- docs/screenshots/ 에 이미지를 올리고 아래 경로를 바꾼다 -->
-<!-- ![홈](docs/screenshots/home.png) ![메모](docs/screenshots/sticky.png) ![클립보드](docs/screenshots/clipboard.png) -->
+Don't need some of them? Turn tools off in Settings — they disappear from menus and shortcuts too.
 
 ## Download
 
-최신 버전은 [**Releases**](https://github.com/Dalso13/desk-tools/releases/latest) 에서 받을 수 있습니다.
+| Platform | Download |
+|---|---|
+| macOS 14+ (Apple Silicon) | [**DeskTools_aarch64.dmg**](https://github.com/Dalso13/desk-tools/releases/latest/download/DeskTools_aarch64.dmg) |
+| Windows 10 / 11 (64-bit) | [**DeskTools_x64-setup.exe**](https://github.com/Dalso13/desk-tools/releases/latest/download/DeskTools_x64-setup.exe) |
 
-- **macOS** (14 이상, Apple Silicon) — `Desk Tools_x.y.z_aarch64.dmg` 를 열어 앱을 응용 프로그램 폴더로 옮깁니다. Apple 공증을 받은 앱이라 바로 열립니다.
-- **Windows** (10 · 11, 64비트) — `Desk Tools_x.y.z_x64-setup.exe` 를 실행합니다.
-  설치 파일에 코드 서명이 없어 처음에 "Windows의 PC 보호" 창이 뜰 수 있습니다. **추가 정보 → 실행** 을 누르면 설치가 이어집니다.
+These links always point to the latest version. Older versions and release notes are on the [Releases](https://github.com/Dalso13/desk-tools/releases) page.
 
-맥에서는 처음 쓸 때 macOS 가 두 가지 권한을 묻습니다. 시스템 설정 › 개인정보 보호 및 보안에서도 켤 수 있습니다.
+## FAQ
 
-- **화면 기록** — 화면 캡처 · 녹화 · 스포이드 · 화면 자가 화면을 읽을 때
-- **손쉬운 사용** — 클립보드 · 스니펫 · 기호에서 고른 것을 쓰던 앱에 바로 붙여 넣을 때
+### macOS asks for Screen Recording and Accessibility
 
-## Architecture
+Screen Recording is used by screenshot, recording, color picker and ruler. Accessibility lets clipboard, snippets and symbols paste straight into the app you were using.
+You can change both later in System Settings › Privacy & Security.
 
-Desk Tools 는 [Tauri 2](https://tauri.app) 위에서 동작합니다. 화면은 [SvelteKit](https://svelte.dev)(Svelte 5)으로, 무거운 처리는 Rust 로 작성했습니다.
+### Windows says "Windows protected your PC"
 
-이미지 변환, 클립보드 감시, 화면 읽기처럼 시간이 걸리거나 운영체제에 닿는 일은 모두 Rust 쪽이 맡습니다. 화면은 그 결과를 보여 주기만 합니다.
-그래서 창을 닫아도 작업과 단축키는 계속 살아 있고, 창은 필요할 때만 엽니다.
-화면과 Rust 사이의 타입은 손으로 맞추지 않고 Rust 정의에서 자동으로 만들어 씁니다.
+The installer isn't code-signed yet, so SmartScreen shows a warning the first time. Click **More info → Run anyway**.
 
-도구 하나는 기능 폴더 하나에 들어 있습니다. 새 도구를 넣어도 사이드바나 홈 같은 공통 화면을 고치지 않도록, 폴더를 추가하면 저절로 등록되는 구조입니다.
+### Where are my notes?
 
-## Performance
+In the `Desk Tools 메모` folder inside your Documents folder, one `.md` file per note. You can change the folder in the Notes settings.
 
-늘 켜 두는 앱이라 **쉬고 있을 때 아무것도 하지 않는 것**을 가장 중요하게 봅니다.
+### Found a bug or have an idea?
 
-- **메모**: 메모가 몇 장이든 화면마다 창을 하나만 씁니다. 고치지 않는 메모는 꾸민 HTML 만 그리고, 편집기는 고치기 시작할 때만 불러왔다가 끝나면 내려놓습니다.
-  메모 여러 장을 띄워 둔 상태에서 메모 쪽이 쓰는 메모리는 50~60MB 수준이고, 쉴 때 CPU 는 0% 입니다. macOS 의 스티커 앱과 비슷하거나 조금 적습니다.
-- **클립보드**: 0.5초마다 클립보드의 변경 번호만 비교합니다. 바뀌었을 때만 내용을 읽습니다.
-- **동영상 · GIF**: 앱 안에 넣은 FFmpeg 를 씁니다. GIF 를 만드는 데 필요한 기능만 넣어 직접 빌드했습니다.
+Open an [issue](https://github.com/Dalso13/desk-tools/issues). Please include your OS and the app version (Settings › Version).
 
 ## License
 
-Desk Tools 는 무료로 배포하지만 소스 코드는 공개하지 않습니다.
+Desk Tools is free to use. The source code is not public — see [LICENSE](LICENSE).
 
-함께 쓰는 오픈 소스:
-
-- [FFmpeg](https://ffmpeg.org) — LGPL 2.1. GPL 기능 없이 필요한 것만 공식 소스로 빌드한 별도 실행 파일로 넣었습니다.
-- [Tauri](https://tauri.app) · [Svelte](https://svelte.dev) · [CodeMirror](https://codemirror.net) 외 — 각 프로젝트의 라이선스(MIT 등)를 따릅니다
-
-문제나 제안은 [Issues](https://github.com/Dalso13/desk-tools/issues) 에 남겨 주세요. 운영체제와 앱 버전(설정 › 버전)을 같이 적어 주시면 빨리 찾을 수 있습니다.
+It's built on open-source software including [Tauri](https://tauri.app), [Svelte](https://svelte.dev), [CodeMirror](https://codemirror.net) and [FFmpeg](https://ffmpeg.org) (LGPL-2.1).
+The full list is in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
