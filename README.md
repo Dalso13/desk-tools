@@ -9,12 +9,7 @@ English · [한국어](README.ko.md)
 **A small toolbox that lives in your menu bar.**
 Screenshots, clipboard history, sticky notes and the little converters you open every day — in one lightweight app for macOS and Windows.
 
-<!-- Hero screenshot: put an image in docs/ and uncomment
 ![Desk Tools](docs/screenshot.png)
--->
-
-> [!NOTE]
-> This repository only hosts installers and release notes. The source code is not public.
 
 ## Contents
 
@@ -77,9 +72,17 @@ You can change both later in System Settings › Privacy & Security.
 
 The installer isn't code-signed yet, so SmartScreen shows a warning the first time. Click **More info → Run anyway**.
 
+### Can I change the language?
+
+Desk Tools follows your system language (English or Korean). You can change it in Settings › General › Language.
+
+### How do I update?
+
+When a new version is out, Desk Tools asks once when you open its window. You can also check anytime in Settings › About › Version.
+
 ### Where are my notes?
 
-In the `Desk Tools 메모` folder inside your Documents folder, one `.md` file per note. You can change the folder in the Notes settings.
+In the `Desk Tools Notes` folder inside your Documents folder, one `.md` file per note. You can change the folder in the Notes settings.
 
 ### Found a bug or have an idea?
 
